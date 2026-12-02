@@ -1,0 +1,10 @@
+*.pt
+*.h5
+*.keras
+*.mp4
+runs/
+Stray-Dogs-*/
+dataset/
+.env
+__pycache__/
+.ipynb_checkpoints/
