@@ -1,0 +1,10 @@
+ultralytics
+opencv-python-headless
+tensorflow
+roboflow
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+folium
